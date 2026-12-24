@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dionous68 — point-and-click adventures for 68k computers</title>
-<meta name="description" content="Dionous68 is a point-and-click adventure engine for the Atari Falcon 030, with the Amiga 1200 planned. Games are made in Visionaire Studio and converted for the old hardware.">
+<meta name="description" content="Dionous68 is a point-and-click adventure engine for the Atari Falcon 030 and the Amiga 1200. Games are made in Visionaire Studio and converted for the old hardware.">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -21,7 +21,8 @@
 <section><div class="wrap">
 <h2>How it works</h2>
 <div class="prose">
-<p>The game is made in Visionaire Studio. A converter reads the project and prepares everything in advance for the target machine: graphics, scripts, text, music and sound. A small engine written in C plays the result.</p>
+<p>The game is made in Visionaire Studio. A converter reads the project and prepares everything in advance for the target machine: graphics, scripts, text, music and sound. A small engine written in C plays the result, with one shared game core for both machines.</p>
+<p><strong>Status, December 2026:</strong> a full-length adventure plays from start to finish on both machines in emulators. It has not yet been tried on real hardware.</p>
 <p>The converter also writes a report of everything it could not convert, so you know what to change before you try the game.</p>
 </div>
 </div></section>
@@ -36,6 +37,15 @@
 </div>
 </div></section>
 <section><div class="wrap">
+<h2>Amiga 1200</h2>
+
+<div class="engine" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
+<div class="box"><h3>On screen</h3><ul><li>AGA, 320&times;256 in 256 colours</li><li>The same scenes, dialogs, inventory and saved games as on the Falcon</li></ul></div>
+<div class="box"><h3>Sound</h3><ul><li>Music streamed from disk on Paula</li><li>Two sound effect channels</li><li>A fade between tracks instead of a crossfade</li></ul></div>
+<div class="box"><h3>You need</h3><ul><li>An A1200 with a hard disk or memory card and Kickstart 3.1</li><li>Extra fast memory for a full-length game (tested with 8 MB)</li><li>A first chapter has started on a stock 2 MB machine; not fully tested yet</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap">
 <h2>Not supported yet</h2>
 <div class="prose">
 <p>Voice acting, video, verb-style interfaces and particle effects. Only a few simple Lua lines are understood, so a game whose logic lives in Lua will not convert well.</p>
@@ -44,14 +54,14 @@
 <section><div class="wrap">
 <h2>What is next</h2>
 <div class="engine">
-<div class="box"><h3>Amiga 1200</h3><ul><li>Planned, with one shared game core for both machines</li></ul></div>
+<div class="box"><h3>Real machines</h3><ul><li>Testing on a real Falcon and a real Amiga 1200</li></ul></div>
 <div class="box"><h3>The code</h3><ul><li>Not public yet</li><li>We will share it here when it is ready</li></ul></div>
 </div>
 
 </div></section>
 <section id="request"><div class="wrap">
 <h2>Try it with your game</h2>
-<p class="lead">Made a point-and-click in Visionaire Studio and want to see it on a Falcon? Ask us.</p>
+<p class="lead">Made a point-and-click in Visionaire Studio and want to see it on a Falcon or an Amiga? Ask us.</p>
 <div class="engine">
 <div class="box"><h3>1. Get in touch</h3><ul><li>Write to us and mention Dionous68</li><li>Tell us about your game: its size, and whether it uses Lua, voice or video</li></ul></div>
 <div class="box"><h3>2. We check it</h3><ul><li>We ask for the project and its assets</li><li>The converter produces a report of what would and would not work</li></ul></div>
